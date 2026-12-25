@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "donorName": "Zod 666",
+      "amount": 10,
+      "message": "o caos também tem um rei!",
+      "top": true
+    },
+    {
+      "donorName": "Marcela",
+      "amount": 5,
+      "stickers": 10,
+      "message": ""
+    },
+    {
+      "donorName": "Anônimo",
+      "amount": 1,
+      "message": ""
+    },
+    {
+      "donorName": "O criador",
+      "amount": 1,
+      "message": "Ajudando a manter sem anúncios 🤍"
+    }
+  ]
+}

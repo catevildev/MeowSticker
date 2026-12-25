@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Retrospectiva · Estúdio de Figurinhas</title>
+  <meta name="description" content="Retrospectiva do Estúdio de Figurinhas: uma lembrança de tudo o que vivemos juntos." />
+  <meta name="theme-color" content="#050806" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://sticker.catevil.com/despedida" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sticker.catevil.com/despedida" />
+  <meta property="og:title" content="Retrospectiva do Sticker" />
+  <meta property="og:description" content="Retrospectiva do Estúdio de Figurinhas: uma lembrança de tudo o que vivemos juntos." />
+  <meta property="og:image" content="https://sticker.catevil.com/og-despedida.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Ícone do Sticker: quadrado verde com figurinha branca" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Retrospectiva do Sticker" />
+  <meta name="twitter:description" content="Retrospectiva do Estúdio de Figurinhas: uma lembrança de tudo o que vivemos juntos." />
+  <meta name="twitter:image" content="https://sticker.catevil.com/og-despedida.png" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/despedida.css?v=show26" />
+</head>
+<body>
+  <div class="stage" id="stage">
+    <canvas id="particles" class="particles" aria-hidden="true"></canvas>
+    <div class="glow glow-a" aria-hidden="true"></div>
+    <div class="glow glow-b" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div id="click-fogos" class="click-fogos" aria-hidden="true"></div>
+
+    <section class="slide slide-open is-active" data-slide="open" data-duration="4000">
+      <div class="open-orbit" id="open-orbit" aria-hidden="true"></div>
+      <img class="brand-mark" src="/icon.svg" alt="Ícone do Sticker" width="72" height="72" />
+      <p class="eyebrow">Retrospectiva</p>
+      <p class="brand-hero">Estúdio de Figurinhas</p>
+      <h1 class="title title-late">Uma história construída por milhares de momentos.</h1>
+      <p class="line line-later">Chegou a hora de olhar para tudo o que vivemos.</p>
+      <button type="button" class="start-btn" id="start-show">Clique na tela pra soltar a sua comemoração</button>
+    </section>
+
+    <section class="slide slide-journey" data-slide="journey" data-duration="4000">
+      <div class="orbit" id="orbit" aria-hidden="true"></div>
+      <div class="center-copy">
+        <p class="eyebrow">Nossa jornada</p>
+        <h2 class="title">Um universo de figurinhas.</h2>
+        <p class="stat-inline"><span id="journey-total">3.151</span></p>
+        <p class="line">figurinhas no acervo público. Obrigado a quem fez este universo crescer.</p>
+      </div>
+    </section>
+
+    <section class="slide slide-donors" data-slide="donors" data-duration="8000">
+      <p class="eyebrow">Top Doadores</p>
+      <h2 class="title">Obrigado pelo apoio.</h2>
+      <div class="donor-row" id="donor-row"></div>
+      <p class="line wide" id="donor-note">Zod 666 é o maior doador de todo o projeto. Obrigado, de coração, a cada um que ajudou o Estúdio a continuar.</p>
+    </section>
+
+    <section class="slide slide-split slide-uniques" data-slide="uniques" data-duration="4000">
+      <div class="split-main">
+        <p class="eyebrow">25 nov — 24 dez 2026</p>
+        <p class="giant" data-count="18267">0</p>
+        <h2 class="title compact">visitantes únicos</h2>
+      </div>
+      <div class="split-side">
+        <p class="side-kicker">Únicos por dia</p>
+        <div class="chart" id="chart-uniques" aria-hidden="true"></div>
+        <p class="line">Este número não é a soma dos visitantes de cada dia. O pico diário foi 4.034 em 26/11.</p>
+      </div>
+    </section>
+
+    <section class="slide slide-rings" data-slide="requests" data-duration="4000">
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="eyebrow">Solicitações</p>
+      <p class="giant" data-count="2824505">0</p>
+      <h2 class="title compact">pedidos ao site</h2>
+      <div class="chart chart-wide" id="chart-requests" aria-hidden="true"></div>
+      <p class="line">Arquivos, páginas e demais requisições. Pico diário: 739.196 em 26/11.</p>
+    </section>
+
+    <section class="slide slide-frame" data-slide="views" data-duration="4000">
+      <div class="film-frame">
+        <p class="eyebrow">Page views</p>
+        <p class="giant" data-count="25757">0</p>
+        <h2 class="title compact">visualizações de página</h2>
+        <div class="chart chart-wide" id="chart-views" aria-hidden="true"></div>
+        <p class="line">Uma métrica diferente de visitantes e de solicitações.</p>
+      </div>
+    </section>
+
+    <section class="slide slide-bar" data-slide="traffic" data-duration="4000">
+      <p class="eyebrow">Tráfego · 25 nov — 24 dez</p>
+      <p class="giant" data-count="644.7" data-decimals="1" data-suffix=" GB">0</p>
+      <div class="split-meter" aria-hidden="true">
+        <span class="meter-cache"></span>
+        <span class="meter-origin"></span>
+      </div>
+      <div class="meter-legend">
+        <p>577,1 GB em cache</p>
+        <p>67,6 GB fora do cache</p>
+      </div>
+      <h2 class="title compact">transferidos</h2>
+      <p class="line">Volume total do período, em gigabytes decimais.</p>
+    </section>
+
+    <section class="slide slide-cache" data-slide="cache" data-duration="4000">
+      <svg class="cache-ring" viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="cache-track" cx="60" cy="60" r="52"></circle>
+        <circle class="cache-value" cx="60" cy="60" r="52"></circle>
+      </svg>
+      <p class="eyebrow">Cache da Cloudflare</p>
+      <p class="giant" data-count="89.52" data-decimals="2" data-suffix="%">0</p>
+      <h2 class="title compact">do tráfego em cache</h2>
+      <p class="line">577,1 GB dos 644,7 GB saíram do cache.</p>
+    </section>
+
+    <section class="slide slide-stickers" data-slide="stickers" data-duration="6000">
+      <div class="float-field" id="float-field" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="center-copy">
+        <p class="eyebrow">As figurinhas</p>
+        <h2 class="title">Elas foram o centro de tudo.</h2>
+      </div>
+    </section>
+
+    <section class="slide slide-peak" data-slide="peak" data-duration="4000">
+      <p class="date-hero">26.11</p>
+      <div class="peak-copy">
+        <p class="eyebrow">Dia de pico</p>
+        <p class="giant" data-count="4034">0</p>
+        <h2 class="title compact">visitantes únicos</h2>
+        <div class="chart" id="chart-peak" aria-hidden="true"></div>
+        <p class="line">739.196 solicitações e 6.919 page views no mesmo dia.</p>
+      </div>
+    </section>
+
+    <section class="slide slide-country" data-slide="country" data-duration="4000">
+      <p class="eyebrow">Origem das solicitações</p>
+      <p class="country-hero">Brasil</p>
+      <p class="giant small" data-count="2665481">0</p>
+      <div class="share-bar" aria-hidden="true"><span></span></div>
+      <p class="line">solicitações. Esse número conta pedidos, não visitantes.</p>
+      <p class="meta">94,37% das solicitações. 102 países no mapa.</p>
+    </section>
+
+    <section class="slide slide-hour" data-slide="hour" data-duration="4000">
+      <div class="clock">
+        <span>21:00</span>
+        <small>24/12 · horário de Brasília</small>
+      </div>
+      <p class="giant" data-count="27">0</p>
+      <h2 class="title compact">visitantes únicos na hora de pico</h2>
+      <div class="chart chart-wide" id="chart-hours" aria-hidden="true"></div>
+      <p class="line">Maior hora do recorte de 24 horas. Nesse recorte: 244 únicos e 9.986 solicitações.</p>
+    </section>
+
+    <section class="slide slide-top" data-slide="top" data-duration="4000">
+      <div class="hero-sticker" id="hero-sticker"></div>
+      <div class="top-copy">
+        <p class="eyebrow">Acervo público</p>
+        <p class="giant" data-count="145">0</p>
+        <h2 class="title compact">envios e downloads</h2>
+        <p class="line">A figurinha mais enviada ou baixada.</p>
+        <p class="meta">2.791 animadas · 769 com envios ou downloads</p>
+      </div>
+    </section>
+
+    <section class="slide slide-thanks" data-slide="thanks" data-duration="4000">
+      <p class="eyebrow">Agradecimento</p>
+      <h2 class="title">Obrigado.</h2>
+      <p class="line wide">Cada acesso, cada figurinha compartilhada e cada pessoa que passou por aqui fez parte dessa história.</p>
+      <p class="line line-late">Obrigado por estar conosco.</p>
+    </section>
+
+    <section class="slide slide-finale" data-slide="finale" data-duration="9000">
+      <div id="fogos" class="fogos" aria-hidden="true"></div>
+      <div class="finale-rays" aria-hidden="true"></div>
+      <div class="festive" id="festive" aria-hidden="true"></div>
+      <div class="year-stage" id="year-stage" aria-hidden="true">
+        <span>2</span><span>0</span><span>2</span><span class="year-flip" id="year-last">6</span>
+      </div>
+      <div class="finale-copy" id="finale-copy">
+        <p class="eyebrow">Encerramento</p>
+        <h2 class="title">Feliz Natal e um Próspero Ano Novo!</h2>
+        <p class="line">Obrigado a todos que fizeram parte dessa história.</p>
+        <p class="brand-end">Estúdio de Figurinhas</p>
+        <button type="button" class="share-btn" id="share">Compartilhe essa lembrança</button>
+        <p class="share-status" id="share-status" hidden></p>
+      </div>
+    </section>
+  </div>
+
+  <audio id="score" loop preload="none"></audio>
+  <button type="button" class="sound-unlock" id="sound-unlock" hidden>Ativar som</button>
+
+  <script src="/fireworks.js" defer></script>
+  <script src="/despedida.js?v=show26" defer></script>
+</body>
+</html>
