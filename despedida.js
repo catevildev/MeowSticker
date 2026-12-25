@@ -91,7 +91,7 @@ const state = {
 
 function api(path) { return `${apiOrigin}${path}`; }
 function thumbUrl(item) {
-  return `/despedida-amostra/${item.id}.gif`;
+  return `/despedida-gifs/${item.id}.webp`;
 }
 function formatCount(value, decimals) {
   return value.toLocaleString("pt-BR", {
@@ -140,11 +140,6 @@ function makeThumb(item, className) {
   img.height = 160;
   img.decoding = "async";
   img.addEventListener("error", () => {
-    if (!img.dataset.fallback) {
-      img.dataset.fallback = "1";
-      img.src = `/despedida-gifs/${item.id}.gif`;
-      return;
-    }
     img.style.visibility = "hidden";
   });
   return img;

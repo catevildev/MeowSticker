@@ -10,6 +10,14 @@
 
 * { box-sizing: border-box; }
 
+html, body,
+h1, h2, h3, h4, h5, h6,
+p, span, a, button, li, label, strong, em, small, div {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
 html, body {
   margin: 0;
   width: 100%;
