@@ -217,15 +217,11 @@ function bars(values, peakIndex) {
 function renderCharts() {
   if (!state.stats) return;
   const days = state.stats.days || [];
-  const hours = state.stats.hours || [];
   const peakDay = days.findIndex((day) => day.date === "2026-11-26");
-  const peakHour = hours.findIndex((hour) => hour.slot === "2026-12-25T00:00:00Z");
   const set = (id, html) => { const el = document.getElementById(id); if (el) el.innerHTML = html; };
-  set("chart-uniques", sparkline(days.map((day) => day.uniques), peakDay));
   set("chart-requests", bars(days.map((day) => day.requests), peakDay));
   set("chart-views", sparkline(days.map((day) => day.pageViews), peakDay));
   set("chart-peak", sparkline(days.map((day) => day.uniques), peakDay));
-  set("chart-hours", bars(hours.map((hour) => hour.uniques), peakHour));
 }
 
 function buildFestive() {
